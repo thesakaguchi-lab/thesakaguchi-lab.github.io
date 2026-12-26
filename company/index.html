@@ -32,9 +32,19 @@ span.n{display:inline-block}
 .btn.red{--c:var(--red);color:#fff}
 .ln{position:relative}.ln::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:8px;background:currentColor;-webkit-mask:var(--ln) center/100% 100% no-repeat;mask:var(--ln) center/100% 100% no-repeat;pointer-events:none}
 a:focus-visible{outline:3px solid var(--red);outline-offset:4px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.tap{padding:14px 46px;animation:push 3s ease-in-out infinite}
+.tap::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,transparent 42%,rgba(255,196,60,.75) 50%,transparent 58%) 130% 0/300% 100% no-repeat;-webkit-mask:var(--st) center/100% 100% no-repeat;mask:var(--st) center/100% 100% no-repeat;animation:shine 3s ease-in-out infinite}
+.hand{position:absolute;right:2px;bottom:-20px;width:42px;height:49px;overflow:visible;pointer-events:none;animation:hand 3s ease-in-out infinite}
+.hand path{fill:#fff;stroke:var(--ink);stroke-width:2.6;stroke-linejoin:round}
+.hand .rp{fill:none;stroke:#ffc43c;stroke-width:3;opacity:0;transform-origin:17px 9px;animation:rp 3s ease-out infinite}
+.tap:hover,.tap:hover .hand{animation-play-state:paused}
+@keyframes push{0%,52%,72%,100%{transform:none}60%{transform:scale(.95)}66%{transform:scale(1.03)}}
+@keyframes hand{0%,38%,80%,100%{transform:translate(5px,8px)}52%{transform:translate(0,2px)}60%{transform:translate(-3px,-5px) scale(.92)}68%{transform:translate(0,2px)}}
+@keyframes rp{0%,58%{opacity:0;transform:scale(.5)}62%{opacity:1}84%,100%{opacity:0;transform:scale(3)}}
+@keyframes shine{0%,4%{background-position:130% 0}46%,100%{background-position:-30% 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tap,.tap::after,.hand,.hand .rp{animation:none}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "株式会社ザ・坂口", "alternateName": ["ザ・坂口", "株式会社ザ・サカグチ"], "url": "https://thesakaguchi-lab.github.io/company/", "logo": "https://thesakaguchi-lab.github.io/company/images/icon.png", "foundingDate": "2024-12", "taxID": "9011001166671", "founder": {"@type": "Person", "name": "おれ坂口", "alternateName": "おれ坂口", "url": "https://thesakaguchi-lab.github.io/"}, "address": {"@type": "PostalAddress", "postalCode": "150-0043", "addressCountry": "JP", "addressRegion": "東京都", "addressLocality": "渋谷区", "streetAddress": "道玄坂1-10-8 渋谷道玄坂東急ビル2F-C"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "株式会社ザ・坂口", "alternateName": ["ザ・坂口", "株式会社ザ・サカグチ"], "url": "https://thesakaguchi-lab.github.io/company/", "logo": "https://thesakaguchi-lab.github.io/company/images/icon.png", "foundingDate": "2024-12", "taxID": "9011001166671", "founder": {"@type": "Person", "name": "おれ坂口", "url": "https://thesakaguchi-lab.github.io/"}, "address": {"@type": "PostalAddress", "postalCode": "150-0043", "addressCountry": "JP", "addressRegion": "東京都", "addressLocality": "渋谷区", "streetAddress": "道玄坂1-10-8 渋谷道玄坂東急ビル2F-C"}}</script>
 </head>
 <body>
 <style>
@@ -81,7 +91,7 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
   <ul class="qs"><li class="ln"><span class="n">お金を稼ぐことが、</span><span class="n">幸せなのか？</span></li><li class="ln"><span class="n">人に認められることが、</span><span class="n">幸せなのか？</span></li><li class="ln"><span class="n">好きなことを、</span><span class="n">仕事にするべきなのか？</span></li></ul>
   <div class="reel"><video src="images/lab_strip.mp4" poster="images/lab_strip.webp" autoplay muted loop playsinline preload="metadata" aria-label="Z世代哲学研究所の対談のようす"></video></div>
   <div class="two"><p>代表の坂口がMCを務める対談番組です。分析される側だったZ世代が、社会を担う側になろうとしている。同世代のいろいろな人生と価値観を聞きながら、正解のない時代に、僕らなりの生き方をつくっていきます。</p>
-  <a class="btn" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener">みんな、なぜそう生きる？<small>YouTubeチャンネルへ</small></a></div>
+  <a class="btn tap" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener"><span><span class="n">Z世代の</span><span class="n">価値観に触れる</span></span><small>YouTubeチャンネルへ</small><svg class="hand" viewBox="0 0 48 56" aria-hidden="true"><circle class="rp" cx="17" cy="9" r="8"/><path d="M13 11a4.500 4.500 0 0 1 9 0v14l12 2.500c4 .9 6.500 4 6 8l-1.500 10c-.6 4-3.500 6.500-7.500 6.500H22c-3 0-5-1.200-6.600-3.600L6.500 35c-1.400-2.200-.8-4.600 1.200-5.700 1.800-1 3.700-.5 5.300 1.200z"/></svg></a></div>
 </section>
 
 <style>
@@ -102,14 +112,17 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
   <p>質問に答えると、ご自身の思想にいちばん近い哲学者がわかる無料の診断サイトです。ソクラテス、ニーチェ、孔子など、18人の哲学者が登場します。哲学の知識は必要ありません。</p>
   <p>大切にしているのは、診断のその先です。ご自身に近い哲学者の考え方を知り、これからをどう生きるかのヒントにしていただくために、この診断を提供しています。</p>
   <dl class="f3"><div><dt>タイプ</dt><dd>18</dd></div><div><dt>質問</dt><dd>26<small>問</small></dd></div><div><dt>所要時間</dt><dd>約8<small>分</small></dd></div></dl>
-  <a class="btn" href="https://www.philosophiatype.com/" target="_blank" rel="noopener">わたしは、何者か？<small>診断してみる</small></a></div>
+  <a class="btn tap" href="https://www.philosophiatype.com/" target="_blank" rel="noopener"><span><span class="n">自分に似ている</span><span class="n">哲学者を探しに行く</span></span><small>診断してみる</small><svg class="hand" viewBox="0 0 48 56" aria-hidden="true"><circle class="rp" cx="17" cy="9" r="8"/><path d="M13 11a4.500 4.500 0 0 1 9 0v14l12 2.500c4 .9 6.500 4 6 8l-1.500 10c-.6 4-3.500 6.500-7.500 6.500H22c-3 0-5-1.200-6.600-3.600L6.500 35c-1.400-2.200-.8-4.600 1.200-5.700 1.800-1 3.700-.5 5.300 1.200z"/></svg></a></div>
   <img src="images/socrates.webp" width="256" height="360" alt="人差し指を立てるソクラテスのイラスト">
 </section>
 
 <style>
 .sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;margin:10px 0 28px}
 .sum b{font:800 clamp(48px,9vw,92px)/1.15 var(--m)}.sum b small{font-size:.45em}
-.ls a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 16px;min-height:76px;padding:12px 0;text-decoration:none}
+.ic{position:relative;isolation:isolate;display:grid;place-items:center;width:64px;height:58px;color:#fff;transition:transform .25s}
+.ic::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);-webkit-mask:var(--st) center/100% 100% no-repeat;mask:var(--st) center/100% 100% no-repeat}
+.ic svg{width:30px;height:30px}.ls a:hover .ic{transform:rotate(-5deg) scale(1.08)}
+.ls a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 16px;min-height:76px;padding:12px 0;text-decoration:none}
 .ls a:hover strong{text-decoration:underline;text-underline-offset:6px}
 .ls strong{font-size:20px;display:block;line-height:1.5}.ls em{font-style:normal;font-size:14px;color:var(--soft)}
 .ls i{font:800 26px/1.2 var(--m);text-align:right}.ls i small{font:400 13px var(--f);display:block;color:var(--soft)}
@@ -120,10 +133,10 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
   <p class="in">代表の坂口が「令和哲学者」として、哲学をショート動画などで発信しているアカウントです。</p>
   <p class="sum"><b>37.6<small>万人</small></b><span>休止中の「坂口カメラ」も含めた合計フォロワー（2026年10月時点）</span></p>
   <div class="ls">
-    <a class="ln" href="https://www.tiktok.com/@ore_muchi" target="_blank" rel="noopener me"><span><strong>TikTok</strong><em>@ore_muchi</em></span><i>12.9万<small>フォロワー</small></i></a>
-    <a class="ln" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener me"><span><strong>YouTube</strong><em>@ore_muchi</em></span><i>6.6万<small>登録者</small></i></a>
-    <a class="ln" href="https://www.instagram.com/ore_muchi/" target="_blank" rel="noopener me"><span><strong>Instagram</strong><em>@ore_muchi</em></span><i>2万<small>フォロワー</small></i></a>
-    <a class="ln" href="https://x.com/oremuchi" target="_blank" rel="noopener me"><span><strong>X</strong><em>@oremuchi</em></span></a>
+    <a class="ln" href="https://www.tiktok.com/@ore_muchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--ink)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l10-2v12"/><circle cx="6.500" cy="18" r="2.500" fill="currentColor"/><circle cx="16.500" cy="15" r="2.500" fill="currentColor"/></svg></b><span><strong>TikTok</strong><em>@ore_muchi</em></span><i>12.9万<small>フォロワー</small></i></a>
+    <a class="ln" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--red)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></b><span><strong>YouTube</strong><em>@ore_muchi</em></span><i>6.6万<small>登録者</small></i></a>
+    <a class="ln" href="https://www.instagram.com/ore_muchi/" target="_blank" rel="noopener me"><b class="ic" style="--c:#a8741a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg></b><span><strong>Instagram</strong><em>@ore_muchi</em></span><i>2万<small>フォロワー</small></i></a>
+    <a class="ln" href="https://x.com/oremuchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--navy)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11h-9l-5 4v-4H4z"/><path d="M8 9h8M8 12.500h5"/></svg></b><span><strong>X</strong><em>@oremuchi</em></span></a>
   </div>
 </section>
 
