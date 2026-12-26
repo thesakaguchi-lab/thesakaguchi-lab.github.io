@@ -64,10 +64,9 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
 <main>
 <header class="band" id="top">
   <div>
-    <p class="role">株式会社ザ・坂口</p>
     <h1><span class="n">哲学の</span><span class="n">スタートアップ</span></h1>
     <p class="lead">AIが発展し、人類がアイデンティティを見失いつつある今こそ、哲学を知る必要がある。株式会社ザ・坂口は、提供するプロダクトを通じて人類が哲学を学び、より幸福に生きられる社会をつくってまいります。</p>
-    <div class="go"><a class="btn" href="#lab">幸せとは、なんだ？<small>Z世代哲学研究所へ</small></a><a class="btn red" href="#type">あなたは、どの哲学者？<small>哲学者タイプ診断へ</small></a></div>
+    <div class="go"><a class="btn" href="#lab"><span><span class="n">正解のない時代で、</span><span class="n">僕らの生き方を考える</span></span><small>Z世代哲学研究所へ</small></a><a class="btn red" href="#type"><span><span class="n">自分の中にある</span><span class="n">哲学を探しに行く</span></span><small>哲学者タイプ診断へ</small></a></div>
   </div>
   <div class="toi"><img class="q" src="images/toi.webp" width="1000" height="1370" alt="筆で書いた「？」。下の点が「，」になっている"></div>
 </header>
@@ -76,27 +75,28 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
 #lab{background:var(--navy);color:#fff}
 #lab .cp{font:600 clamp(18px,2.6vw,24px)/1.7 var(--m);margin-top:10px}
 .qs{list-style:none;margin:clamp(32px,5vw,56px) 0;padding:0}
-.qs li{font:800 clamp(22px,4.4vw,44px)/1.4 var(--m);padding:clamp(16px,2.4vw,26px) 0}
+.qs li{white-space:nowrap;font:800 clamp(16px,5vw,44px)/1.4 var(--m);padding:clamp(16px,2.4vw,26px) 0}
 .two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(32px,6vw,88px);align-items:end}
 #lab .btn{--c:#fff;color:var(--navy);justify-self:end}
 @media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}#lab .btn{justify-self:stretch}}
-#lab{overflow:hidden}
+#lab{overflow:hidden}.say p+p{margin-top:1em}
 .reel{margin:0 calc(-1*max(5vw,20px,calc((100vw - 1160px)/2))) clamp(32px,5vw,56px);overflow:hidden}
 .reel video{display:block;width:100%;height:auto;aspect-ratio:1920/376;object-fit:cover}
 @media(max-width:680px){.reel video{width:200%;margin-left:-50%}}
 </style>
 <section class="band" id="lab">
   <h2><span class="n">Z世代</span><span class="n">哲学研究所</span></h2>
-  <p class="cp"><span class="n">哲学メディア。</span><span class="n">語られる世代から、</span><span class="n">語る世代へ。</span></p>
-  <ul class="qs"><li class="ln"><span class="n">お金を稼ぐことが、</span><span class="n">幸せなのか？</span></li><li class="ln"><span class="n">人に認められることが、</span><span class="n">幸せなのか？</span></li><li class="ln"><span class="n">好きなことを、</span><span class="n">仕事にするべきなのか？</span></li></ul>
+  <p class="cp">哲学メディア。<br><span class="n">語られる世代から、</span><span class="n">語る世代へ。</span></p>
+  <ul class="qs"><li class="ln">お金を稼ぐことが、幸せなのか？</li><li class="ln">人に認められることが、幸せなのか？</li><li class="ln">働かなくても、人は幸せなのか？</li></ul>
   <div class="reel"><video src="images/lab_strip.mp4?v=2" poster="images/lab_strip.webp?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Z世代哲学研究所の対談のようす"></video></div>
-  <div class="two"><p>代表の坂口がMCを務める対談番組です。分析される側だったZ世代が、社会を担う側になろうとしている。同世代のいろいろな人生と価値観を聞きながら、正解のない時代に、僕らなりの生き方をつくっていきます。</p>
+  <div class="two"><div class="say"><p>代表のおれ坂口がMCを務める、対談番組です。これまで大人から分析される側だったZ世代も、大人になり、社会を担う側になろうとしています。</p>
+  <p>AIの進化によって、働かなくてもいい時代が来るとも言われています。現代は、急速に変わっています。だからこそ、これまで当たり前だった価値観にも、アップデートが必要です。</p>
+  <p>我々Z世代の新たな生き方と、新たな幸せの形を、一緒に考えていきましょう。</p></div>
   <a class="btn tap" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener"><span><span class="n">Z世代の</span><span class="n">価値観に触れる</span></span><small>YouTubeチャンネルへ</small><svg class="hand" viewBox="0 0 48 56" aria-hidden="true"><circle class="rp" cx="17" cy="9" r="8"/><path d="M13 11a4.500 4.500 0 0 1 9 0v14l12 2.500c4 .9 6.500 4 6 8l-1.500 10c-.6 4-3.500 6.500-7.500 6.500H22c-3 0-5-1.200-6.600-3.600L6.500 35c-1.400-2.200-.8-4.600 1.200-5.700 1.800-1 3.700-.5 5.300 1.200z"/></svg></a></div>
 </section>
 
 <style>
-#type{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 48px;padding-bottom:0}
-#type .t{padding-bottom:clamp(48px,7vw,96px)}
+#type{background:var(--red);color:#fff;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 48px;align-items:center}
 #type p{margin:16px 0 0;max-width:32em}
 .f3{display:flex;gap:clamp(8px,2vw,24px);margin:28px 0 30px}
 .f3 div{position:relative;flex:0 1 150px;aspect-ratio:1;display:flex;flex-direction:column-reverse;align-items:center;justify-content:center}.f3 dt{font-size:14px;line-height:1.4}
@@ -104,8 +104,28 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
 .f3 dd{margin:0;font:800 clamp(27px,4.4vw,42px)/1.1 var(--m);white-space:nowrap}.f3 small{font-size:.45em;margin-left:2px}
 #type .btn{--c:#fff;color:var(--red)}
 #type a:focus-visible,#lab a:focus-visible{outline-color:#fff}
-#type img{align-self:end;justify-self:center;width:min(100%,300px)}
-@media(max-width:680px){#type{grid-template-columns:minmax(0,1fr)}#type .t{padding-bottom:0}#type .btn{width:100%}#type img{width:190px}}
+.st{text-align:center;min-width:0}
+.fig{position:relative;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;height:clamp(320px,38vw,440px);touch-action:pan-y;user-select:none;overflow:hidden}
+.fig::before{content:"";position:absolute;height:88%;aspect-ratio:1;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--paper);border-radius:50%}
+.fig img{position:relative;height:100%;width:auto;max-width:78%;object-fit:contain}
+.fig img.inr{animation:inr .38s cubic-bezier(.16,1,.3,1)}.fig img.inl{animation:inl .38s cubic-bezier(.16,1,.3,1)}
+@keyframes inr{from{transform:translateX(90%) skewX(-10deg);opacity:0}}@keyframes inl{from{transform:translateX(-90%) skewX(10deg);opacity:0}}
+.ar{position:absolute;z-index:2;left:0;top:50%;margin-top:-28px;width:52px;height:56px;border:0;background:none;cursor:pointer;color:inherit}
+.ar::before{content:"";position:absolute;inset:0;background:var(--ink);-webkit-mask:var(--st) center/100% 100% no-repeat;mask:var(--st) center/100% 100% no-repeat}
+.ar::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:12px;border:solid #fff;border-width:0 0 4px 4px;transform:translate(-35%,-50%) rotate(45deg)}
+.ar.nx{left:auto;right:0}.ar.nx::after{transform:translate(-65%,-50%) rotate(225deg)}
+.cap{margin-top:14px;min-height:76px}.cap strong{display:block;font:800 clamp(26px,3vw,34px)/1.3 var(--m)}.cap span{font-weight:700}
+#type .st a{display:inline-flex;min-height:44px;align-items:center;color:#fff;font-size:15px;text-underline-offset:5px}
+.pick{grid-column:1/-1;min-width:0}#type .pick p{margin:0 0 12px;font-weight:700}
+.fs{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px}
+.fs button{padding:0;border:0;background:var(--paper);color:var(--ink);cursor:pointer;font:700 11px/1.3 var(--f);display:flex;flex-direction:column;position:relative;transition:transform .15s}
+.fs i{display:block;width:100%;aspect-ratio:1;background:url(images/ph/faces.webp) calc(var(--k)*100%/17) 0/1800% 100% no-repeat}
+.fs span{display:grid;place-items:center;min-height:32px;padding:2px;background:var(--ink);color:#fff;letter-spacing:-.04em}
+.fs button:hover{transform:translateY(-3px)}
+.fs [aria-pressed=true]{z-index:1;transform:scale(1.07);box-shadow:0 0 0 4px #ffc43c}
+.fs button:focus-visible,.ar:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.fig img.inr,.fig img.inl{animation:none}}
+@media(max-width:680px){#type{grid-template-columns:minmax(0,1fr)}#type .btn{width:100%}.fs{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}.fs button{font-size:9.500px}.fs span{min-height:30px}}
 </style>
 <section class="band" id="type">
   <div class="t"><h2><span class="n">哲学者タイプ</span><span class="n">診断</span></h2>
@@ -113,31 +133,12 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
   <p>大切にしているのは、診断のその先です。ご自身に近い哲学者の考え方を知り、これからをどう生きるかのヒントにしていただくために、この診断を提供しています。</p>
   <dl class="f3"><div><dt>タイプ</dt><dd>18</dd></div><div><dt>質問</dt><dd>26<small>問</small></dd></div><div><dt>所要時間</dt><dd>約8<small>分</small></dd></div></dl>
   <a class="btn tap" href="https://www.philosophiatype.com/" target="_blank" rel="noopener"><span><span class="n">自分に似ている</span><span class="n">哲学者を探しに行く</span></span><small>診断してみる</small><svg class="hand" viewBox="0 0 48 56" aria-hidden="true"><circle class="rp" cx="17" cy="9" r="8"/><path d="M13 11a4.500 4.500 0 0 1 9 0v14l12 2.500c4 .9 6.500 4 6 8l-1.500 10c-.6 4-3.500 6.500-7.500 6.500H22c-3 0-5-1.200-6.600-3.600L6.500 35c-1.400-2.200-.8-4.600 1.200-5.700 1.800-1 3.700-.5 5.300 1.200z"/></svg></a></div>
-  <img src="images/socrates.webp" width="256" height="360" alt="人差し指を立てるソクラテスのイラスト">
-</section>
-
-<style>
-.sum{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;margin:10px 0 28px}
-.sum b{font:800 clamp(48px,9vw,92px)/1.15 var(--m)}.sum b small{font-size:.45em}
-.ic{position:relative;isolation:isolate;display:grid;place-items:center;width:64px;height:58px;color:#fff;transition:transform .25s}
-.ic::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);-webkit-mask:var(--st) center/100% 100% no-repeat;mask:var(--st) center/100% 100% no-repeat}
-.ic svg{width:30px;height:30px}.ls a:hover .ic{transform:rotate(-5deg) scale(1.08)}
-.ls a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 16px;min-height:76px;padding:12px 0;text-decoration:none}
-.ls a:hover strong{text-decoration:underline;text-underline-offset:6px}
-.ls strong{font-size:20px;display:block;line-height:1.5}.ls em{font-style:normal;font-size:14px;color:var(--soft)}
-.ls i{font:800 26px/1.2 var(--m);text-align:right}.ls i small{font:400 13px var(--f);display:block;color:var(--soft)}
-.in{margin-top:10px;max-width:36em}
-</style>
-<section class="band" id="sns">
-  <h2><span class="n">おれ坂口</span></h2>
-  <p class="in">代表の坂口が「令和哲学者」として、哲学をショート動画などで発信しているアカウントです。</p>
-  <p class="sum"><b>37.6<small>万人</small></b><span>休止中の「坂口カメラ」も含めた合計フォロワー（2026年10月時点）</span></p>
-  <div class="ls">
-    <a class="ln" href="https://www.tiktok.com/@ore_muchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--ink)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l10-2v12"/><circle cx="6.500" cy="18" r="2.500" fill="currentColor"/><circle cx="16.500" cy="15" r="2.500" fill="currentColor"/></svg></b><span><strong>TikTok</strong><em>@ore_muchi</em></span><i>12.9万<small>フォロワー</small></i></a>
-    <a class="ln" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--red)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></b><span><strong>YouTube</strong><em>@ore_muchi</em></span><i>6.6万<small>登録者</small></i></a>
-    <a class="ln" href="https://www.instagram.com/ore_muchi/" target="_blank" rel="noopener me"><b class="ic" style="--c:#a8741a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg></b><span><strong>Instagram</strong><em>@ore_muchi</em></span><i>2万<small>フォロワー</small></i></a>
-    <a class="ln" href="https://x.com/oremuchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--navy)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11h-9l-5 4v-4H4z"/><path d="M8 9h8M8 12.500h5"/></svg></b><span><strong>X</strong><em>@oremuchi</em></span></a>
+  <div class="st" id="st">
+    <div class="fig"><button type="button" class="ar" id="pv" aria-label="前の哲学者"></button><img id="pi" src="images/ph/socrates.webp" width="342" height="720" alt="ソクラテスのイラスト" draggable="false"><button type="button" class="ar nx" id="nt" aria-label="次の哲学者"></button></div>
+    <div class="cap" id="cap"><strong id="pn">ソクラテス</strong><span id="pc">問い続けることをやめない人</span></div>
+    <a id="pl" href="https://www.philosophiatype.com/philosophers/socrates" target="_blank" rel="noopener">この哲学者を詳しく見る</a>
   </div>
+  <div class="pick"><p>気になる哲学者を選んでみてください。</p><div class="fs" id="fs"><button type="button" data-i="buddha" data-c="執着を手放し、静けさへ向かう人" aria-pressed="false" style="--k:0"><i></i><span>ブッダ</span></button><button type="button" data-i="confucius" data-c="関係と礼を重んじる人" aria-pressed="false" style="--k:1"><i></i><span>孔子</span></button><button type="button" data-i="socrates" data-c="問い続けることをやめない人" aria-pressed="true" style="--k:2"><i></i><span>ソクラテス</span></button><button type="button" data-i="plato" data-c="理想の完成形を思い描く人" aria-pressed="false" style="--k:3"><i></i><span>プラトン</span></button><button type="button" data-i="aristotle" data-c="現実を観察し、中庸を選ぶ人" aria-pressed="false" style="--k:4"><i></i><span>アリストテレス</span></button><button type="button" data-i="epicurus" data-c="穏やかな満足を大切にする人" aria-pressed="false" style="--k:5"><i></i><span>エピクロス</span></button><button type="button" data-i="machiavelli" data-c="目的のために現実的に動く人" aria-pressed="false" style="--k:6"><i></i><span>マキャヴェリ</span></button><button type="button" data-i="hobbes" data-c="秩序と安全を最優先する人" aria-pressed="false" style="--k:7"><i></i><span>ホッブズ</span></button><button type="button" data-i="descartes" data-c="すべてを疑い、確かな一歩を築く人" aria-pressed="false" style="--k:8"><i></i><span>デカルト</span></button><button type="button" data-i="hume" data-c="経験を信じ、決めつけない人" aria-pressed="false" style="--k:9"><i></i><span>ヒューム</span></button><button type="button" data-i="rousseau" data-c="自然な感情と自由を信じる人" aria-pressed="false" style="--k:10"><i></i><span>ルソー</span></button><button type="button" data-i="kant" data-c="自分の原則を最後まで貫く人" aria-pressed="false" style="--k:11"><i></i><span>カント</span></button><button type="button" data-i="hegel" data-c="対立を越えて統合へ進む人" aria-pressed="false" style="--k:12"><i></i><span>ヘーゲル</span></button><button type="button" data-i="schopenhauer" data-c="意志と苦しみを見つめる人" aria-pressed="false" style="--k:13"><i></i><span>ショーペンハウアー</span></button><button type="button" data-i="kierkegaard" data-c="自分の実存を突き詰める人" aria-pressed="false" style="--k:14"><i></i><span>キェルケゴール</span></button><button type="button" data-i="marx" data-c="仕組みごと変えようとする人" aria-pressed="false" style="--k:15"><i></i><span>マルクス</span></button><button type="button" data-i="nietzsche" data-c="既存の価値を超えていく人" aria-pressed="false" style="--k:16"><i></i><span>ニーチェ</span></button><button type="button" data-i="sartre" data-c="自由に選び、引き受ける人" aria-pressed="false" style="--k:17"><i></i><span>サルトル</span></button></div></div>
 </section>
 
 <style>
@@ -157,13 +158,13 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
 <style>
 #make .in2{margin-top:16px;max-width:36em}
 .dai{background:#fff;padding:clamp(22px,3vw,34px);margin-top:clamp(24px,3vw,36px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px 40px;align-items:center}
-.dai h3{font-size:clamp(21px,2.4vw,27px);color:var(--red)}.zei{margin-top:28px;font-size:14px;color:var(--soft)}
+.dai h3{font-size:clamp(21px,2.4vw,27px);color:var(--red)}
 @media(max-width:680px){.dai{grid-template-columns:minmax(0,1fr)}}
 .menu{list-style:none;margin:4px 0 0;padding:0}
 .menu li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 330px;gap:6px 32px;align-items:center;padding:24px 0}
 .menu h3{font-size:clamp(23px,2.6vw,30px)}
 .menu b{font:800 clamp(28px,3.4vw,40px)/1.2 var(--m);color:var(--red);white-space:nowrap}.menu b small{font:400 14px var(--f);color:var(--soft);margin-right:8px}
-.menu b em{display:block;font:400 14px/1.6 var(--f);color:var(--soft)}.menu b span{display:block}.menu b{text-align:right}
+.menu b em{font:400 14px/1.6 var(--f);color:var(--soft)}.menu b span{display:block}.menu b{text-align:right}
 .ask{display:grid;grid-template-columns:minmax(0,1.5fr) auto;gap:24px 48px;align-items:center;margin-top:32px}
 .ask h3{font-size:22px;margin-bottom:6px}
 @media(max-width:680px){.menu li,.ask{grid-template-columns:minmax(0,1fr)}.menu b{text-align:left}}
@@ -173,18 +174,25 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
   <p class="in2">どう生きてきたのか、なぜこの仕事をしているのか。経営者、お店、会社の人生と哲学を、映像として作成いたします。</p>
   <div class="dai"><h3><span class="n">ご依頼主のための、</span><span class="n">動画制作代行です。</span></h3>
     <p>撮影や編集を当社が代行し、完成した動画をお渡しいたします。当社や代表のチャンネルに掲載するための動画ではございません。YouTube、Instagram、TikTok、自社サイトなど、お好きな媒体に投稿いただけます。</p></div>
-  <p class="zei">大きい数字は税抜の料金です。</p>
   <ul class="menu">
-    <li class="ln"><h3>密着動画</h3><p>お仕事の現場や一日に密着し、ご依頼主の人生にフォーカスしたドキュメンタリー映像を作成いたします。</p><b><small>1本</small>¥100,000〜<em>税込 ¥110,000〜</em></b></li>
-    <li class="ln"><h3>対談動画</h3><p>YouTube番組「Z世代哲学研究所」と同様の機材と編集で、対談動画を作成いたします。聞き手は代表の坂口に限らず、ご希望に合わせてご相談いただけます。</p><b><small>1本</small>¥100,000〜<em>税込 ¥110,000〜</em></b></li>
-    <li class="ln"><h3>ショート動画</h3><p>TikTok、Instagram、YouTube向けの縦型動画を作成いたします。</p><b><span><small>撮影はお客さま 1本</small>¥10,000〜<em>税込 ¥11,000〜</em></span><span><small>撮影もおまかせ 1本</small>¥20,000〜<em>税込 ¥22,000〜</em></span></b></li>
-    <li class="ln"><h3>月額SNS運用</h3><p>ショート動画を毎月10本作成し、SNSの運用を代行いたします。料金は撮影の有無や内容によって変わるため、ご相談のうえでお見積りいたします。</p><b><small>月10本</small>¥100,000〜<em>税込 ¥110,000〜</em></b></li>
+    <li class="ln"><h3>密着動画</h3><p>お仕事の現場や一日に密着し、ご依頼主の人生にフォーカスしたドキュメンタリー映像を作成いたします。</p><b><small>1本</small>¥100,000〜<em>（税抜）</em></b></li>
+    <li class="ln"><h3>対談動画</h3><p>YouTube番組「Z世代哲学研究所」と同様の機材と編集で、対談動画を作成いたします。聞き手は代表の坂口に限らず、ご希望に合わせてご相談いただけます。</p><b><small>1本</small>¥100,000〜<em>（税抜）</em></b></li>
+    <li class="ln"><h3>ショート動画</h3><p>TikTok、Instagram、YouTube向けの縦型動画を作成いたします。</p><b><span><small>撮影はお客さま 1本</small>¥10,000〜<em>（税抜）</em></span><span><small>撮影もおまかせ 1本</small>¥20,000〜<em>（税抜）</em></span></b></li>
+    <li class="ln"><h3>月額SNS運用</h3><p>ショート動画を毎月10本作成し、SNSの運用を代行いたします。料金は撮影の有無や内容によって変わるため、ご相談のうえでお見積りいたします。</p><b><small>月10本</small>¥100,000〜<em>（税抜）</em></b></li>
   </ul>
   <div class="ask"><div><h3>その他のご相談</h3><p>Vlogの編集、会社のビジョン・ミッション・バリューの発信なども承ります。業種は問いません。</p></div>
   <a class="btn" href="#contact">あなたの人生は、どんな物語？<small>制作を相談する</small></a></div>
 </section>
 
 <style>
+.ic{position:relative;isolation:isolate;display:grid;place-items:center;width:64px;height:58px;color:#fff;transition:transform .25s}
+.ic::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c);-webkit-mask:var(--st) center/100% 100% no-repeat;mask:var(--st) center/100% 100% no-repeat}
+.ic svg{width:30px;height:30px}.ls a:hover .ic{transform:rotate(-5deg) scale(1.08)}
+.ls a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 16px;min-height:76px;padding:12px 0;text-decoration:none}
+.ls a:hover strong{text-decoration:underline;text-underline-offset:6px}
+.ls strong{font-size:20px;display:block;line-height:1.5}.ls em{font-style:normal;font-size:14px;color:var(--soft)}
+.ls i{font:800 26px/1.2 var(--m);text-align:right}.ls i small{font:400 13px var(--f);display:block;color:var(--soft)}
+.sn{grid-column:1/-1;min-width:0}.ls a:last-child::after,.ls a:last-child::before{display:none}.sn>p{font-weight:700;margin-bottom:6px}.sn>p small{display:block;font:400 14px/1.6 var(--f);color:var(--soft)}
 #corp{background:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:28px 48px;align-items:start}
 .ac{position:relative}.ac summary{display:flex;align-items:center;gap:18px;min-height:88px;padding:14px 44px 14px 0;position:relative;cursor:pointer;list-style:none;font:800 clamp(20px,2.4vw,25px)/1.4 var(--m)}
 .ac summary::-webkit-details-marker{display:none}
@@ -212,7 +220,14 @@ footer a{min-height:44px;display:inline-flex;align-items:center}footer span{alig
         <dl class="t2"><div><dt>名前</dt><dd>おれ坂口</dd></div><div><dt>生まれ</dt><dd>1998年、埼玉県さいたま市出身</dd></div><div><dt>学歴</dt><dd>県立浦和高校 卒業<br>上智大学 文学部 卒業</dd></div><div><dt>略歴</dt><dd class="bio">
           <p>学生時代から、インフルエンサーとして活動。「おれ坂口」の名前でショート動画を中心にバズを生み、総再生回数は3億回を超える。友人のインフルエンサー、あんず・レイラと組んだ<a href="https://www.youtube.com/@saka_camera" target="_blank" rel="noopener">「坂口カメラ」</a>でも、多くのバズを生み出した。</p>
           <p>インフルエンサー活動と同時に、企業や個人のSNS運用代行、法人の動画広告の制作も手がける。2024年12月、株式会社ザ・坂口を設立。</p>
-          <p>現在は「令和哲学者」として発信し、「哲学者タイプ診断」を世に広めている。YouTubeでは、対談ポッドキャスト「Z世代哲学研究所」のMCを務める。</p></dd></div></dl></div>
+          <p>現在は「令和哲学者」として発信し、「哲学者タイプ診断」を世に広めている。YouTubeでは、対談ポッドキャスト「Z世代哲学研究所」のMCを務める。</p></dd></div></dl>
+        <div class="sn"><p>SNS合計フォロワー 37.6万人<small>休止中の「坂口カメラ」を含む（2026年10月時点）</small></p>
+  <div class="ls">
+    <a class="ln" href="https://www.tiktok.com/@ore_muchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--ink)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l10-2v12"/><circle cx="6.500" cy="18" r="2.500" fill="currentColor"/><circle cx="16.500" cy="15" r="2.500" fill="currentColor"/></svg></b><span><strong>TikTok</strong><em>@ore_muchi</em></span><i>12.9万<small>フォロワー</small></i></a>
+    <a class="ln" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--red)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></b><span><strong>YouTube</strong><em>@ore_muchi</em></span><i>6.6万<small>登録者</small></i></a>
+    <a class="ln" href="https://www.instagram.com/ore_muchi/" target="_blank" rel="noopener me"><b class="ic" style="--c:#a8741a" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg></b><span><strong>Instagram</strong><em>@ore_muchi</em></span><i>2万<small>フォロワー</small></i></a>
+    <a class="ln" href="https://x.com/oremuchi" target="_blank" rel="noopener me"><b class="ic" style="--c:var(--navy)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11h-9l-5 4v-4H4z"/><path d="M8 9h8M8 12.500h5"/></svg></b><span><strong>X</strong><em>@oremuchi</em></span></a>
+  </div></div></div>
     </details>
   </div>
 </section>
@@ -230,8 +245,8 @@ input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px soli
 @media(max-width:680px){#contact{grid-template-columns:minmax(0,1fr)}#contact .e{display:none}form .btn{width:100%}}
 </style>
 <section class="band" id="contact">
-  <div><h2><span class="n">その問いを、</span><span class="n">聞かせてください。</span></h2>
-  <p style="margin-top:16px">制作や運用のご相談、番組への出演、取材など。内容が固まっていない段階でも、お気軽にご相談ください。</p><div class="e" aria-hidden="true"></div></div>
+  <div><h2><span class="n">お気軽に</span><span class="n">ご相談ください。</span></h2>
+  <p style="margin-top:16px">制作や運用のご相談、番組への出演、取材など。内容が固まっていない段階でも構いません。</p><div class="e" aria-hidden="true"></div></div>
   <form id="cf">
     <div><label for="c-name">お名前</label><input type="text" id="c-name" autocomplete="name" required></div>
     <div><label for="c-org">会社名・お店の名前<small>任意</small></label><input type="text" id="c-org" autocomplete="organization"></div>
@@ -239,7 +254,7 @@ input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px soli
     <fieldset><legend>相談したいこと<small>複数選択可</small></legend><div class="ck" id="kinds"><label><input type="checkbox" id="k1" value="密着動画">密着動画</label><label><input type="checkbox" id="k2" value="対談動画">対談動画</label><label><input type="checkbox" id="k3" value="ショート動画">ショート動画</label><label><input type="checkbox" id="k4" value="月額SNS運用">月額SNS運用</label><label><input type="checkbox" id="k5" value="出演・取材">出演・取材</label><label><input type="checkbox" id="k6" value="その他">その他</label></div></fieldset>
     <div><label for="c-msg">内容</label><textarea id="c-msg" required></textarea></div>
     <input type="text" id="c-web" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
-    <button class="btn" type="submit">問いを、投げかける<small id="blab">内容をコピーして次へ</small></button>
+    <button class="btn" type="submit"><span id="blab">内容をコピーして次へ</span></button>
     <div id="done" role="status" hidden><p id="dmsg"></p><textarea id="dtxt" readonly aria-label="送る内容"></textarea><a id="dlink" href="https://www.instagram.com/ore_muchi/" target="_blank" rel="noopener">Instagram（@ore_muchi）を開いて、DMに貼り付ける</a></div>
   </form>
 </section>
@@ -251,19 +266,34 @@ const SEND_TO="https://script.google.com/macros/s/AKfycbxwqsvzRaS-wkvnHMQ_HoE0u6
 const b=document.body,$=i=>document.getElementById(i);b.classList.add('js');
 const go=()=>{const c=location.hash==='#contact',was=b.classList.contains('on');b.classList.toggle('on',c);if(c)scrollTo(0,0);else if(was&&location.hash.length>1)$(location.hash.slice(1))?.scrollIntoView()};
 addEventListener('hashchange',go);go();
-if(SEND_TO)$('blab').textContent='送信する';
+if(SEND_TO)$('blab').textContent='フォームを送る';
 $('cf').addEventListener('submit',async e=>{e.preventDefault();
 const k=[...document.querySelectorAll('#kinds input:checked')].map(x=>x.value).join('、')||'未選択';
 const t=`【HPからのお問い合わせ】\nお名前：${$('c-name').value}\n会社名：${$('c-org').value||'なし'}\nメール：${$('c-mail').value}\n相談したいこと：${k}\n\n${$('c-msg').value}`;
 if(SEND_TO){const bt=e.target.querySelector('button');bt.disabled=true;$('blab').textContent='送信中…';let sent=false;
 try{const q=await fetch(SEND_TO,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name:$('c-name').value,org:$('c-org').value,mail:$('c-mail').value,kinds:k,msg:$('c-msg').value,website:$('c-web').value})});sent=(await q.json()).ok===true}catch{}
-bt.disabled=false;$('blab').textContent='送信する';
+bt.disabled=false;$('blab').textContent='フォームを送る';
 if(sent){$('cf').reset();$('done').hidden=false;$('dtxt').hidden=true;$('dlink').hidden=true;$('dmsg').textContent='送信いたしました。内容を確認のうえ、メールでご返信いたします。';return}}
 $('dtxt').hidden=$('dlink').hidden=false;$('dtxt').value=t;$('done').hidden=false;let ok=true;try{await navigator.clipboard.writeText(t)}catch{ok=false}
 $('dmsg').textContent=ok?'内容をコピーしました。まだ送信されていません。下のリンクからDMに貼り付けて送ってください。':'まだ送信されていません。下の内容をコピーして、DMに貼り付けて送ってください。';$('done').scrollIntoView({block:'center'})});
 }
 </script>
 
+<script>
+{
+const $=i=>document.getElementById(i),bs=[...$('fs').children],im=$('pi');let n=2,t,q=0;
+const src=i=>'images/ph/'+bs[(i+bs.length)%bs.length].dataset.i+'.webp',pre=i=>{new Image().src=src(i)};
+const show=(i,d)=>{n=(i+bs.length)%bs.length;const b=bs[n],name=b.textContent,my=++q,w=new Image();w.src=src(n);
+bs.forEach(x=>x.setAttribute('aria-pressed',x===b));$('pn').textContent=name;$('pc').textContent=b.dataset.c;$('pl').href='https://www.philosophiatype.com/philosophers/'+b.dataset.i;
+w.decode().catch(()=>{}).then(()=>{if(my!==q)return;im.src=w.src;im.alt=name+'のイラスト';im.className='';void im.offsetWidth;im.className=d<0?'inl':'inr'});pre(n+1)};
+const stop=()=>{clearInterval(t);t=0;done=true;$('cap').setAttribute('aria-live','polite')};let done=matchMedia('(prefers-reduced-motion:reduce)').matches;
+bs.forEach((b,i)=>b.addEventListener('click',()=>{stop();show(i,i<n?-1:1)}));
+$('pv').addEventListener('click',()=>{stop();show(n-1,-1)});$('nt').addEventListener('click',()=>{stop();show(n+1,1)});
+let x0=null;const f=im.parentNode;f.addEventListener('pointerdown',e=>x0=e.clientX);f.addEventListener('pointercancel',()=>x0=null);
+addEventListener('pointerup',e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>36){stop();show(n+(d<0?1:-1),d<0?1:-1)}});
+new IntersectionObserver(([e])=>{clearInterval(t);if(e.isIntersecting&&!done){pre(n+1);t=setInterval(()=>show(n+1,1),2200)}},{threshold:.4}).observe($('st'));
+}
+</script>
 <script>if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll(".reel video").forEach(v=>{v.removeAttribute("autoplay");v.pause()})</script>
 </body>
 </html>
