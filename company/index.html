@@ -69,11 +69,16 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.15}
 .two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(32px,6vw,88px);align-items:end}
 #lab .btn{--c:#fff;color:var(--navy);justify-self:end}
 @media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}#lab .btn{justify-self:stretch}}
+#lab{overflow:hidden}
+.reel{margin:0 calc(-1*max(5vw,20px,calc((100vw - 1160px)/2))) clamp(32px,5vw,56px);overflow:hidden}
+.reel video{display:block;width:100%;height:auto;aspect-ratio:1920/376;object-fit:cover}
+@media(max-width:680px){.reel video{width:200%;margin-left:-50%}}
 </style>
 <section class="band" id="lab">
   <h2><span class="n">Z世代</span><span class="n">哲学研究所</span></h2>
   <p class="cp"><span class="n">哲学メディア。</span><span class="n">語られる世代から、</span><span class="n">語る世代へ。</span></p>
   <ul class="qs"><li class="ln"><span class="n">お金を稼ぐことが、</span><span class="n">幸せなのか？</span></li><li class="ln"><span class="n">人に認められることが、</span><span class="n">幸せなのか？</span></li><li class="ln"><span class="n">好きなことを、</span><span class="n">仕事にするべきなのか？</span></li></ul>
+  <div class="reel"><video src="images/lab_strip.mp4" poster="images/lab_strip.webp" autoplay muted loop playsinline preload="metadata" aria-label="Z世代哲学研究所の対談のようす"></video></div>
   <div class="two"><p>代表の坂口がMCを務める対談番組です。分析される側だったZ世代が、社会を担う側になろうとしている。同世代のいろいろな人生と価値観を聞きながら、正解のない時代に、僕らなりの生き方をつくっていきます。</p>
   <a class="btn" href="https://www.youtube.com/@ore_muchi" target="_blank" rel="noopener">みんな、なぜそう生きる？<small>YouTubeチャンネルへ</small></a></div>
 </section>
@@ -245,5 +250,6 @@ $('dmsg').textContent=ok?'内容をコピーしました。まだ送信されて
 }
 </script>
 
+<script>if(matchMedia("(prefers-reduced-motion:reduce)").matches)document.querySelectorAll(".reel video").forEach(v=>{v.removeAttribute("autoplay");v.pause()})</script>
 </body>
 </html>
